@@ -1,0 +1,540 @@
+/* Reset default styles for consistency */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body background color */
+body {
+  background: #f5f7fa;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Remove list styles */
+ul {
+  list-style: none;
+}
+
+/* Container for layout */
+.container {
+  width: 90%;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* Header styles */
+header {
+  background: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation flex container */
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Brand styles */
+.brand {
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand img {
+  width: 130px;
+}
+
+/* Search bar styles */
+.search-bar {
+  flex: 1;
+  display: flex;
+  /* gap: 10px; */
+  border: 2px solid #1e7be7;
+  border-radius: 7.4px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.search-bar select {
+  padding: 10px;
+  border: 2px solid #1e7be7;
+  border-radius: 5px;
+}
+
+/* .search-bar select .this{
+  cursor: pointer;
+}
+.search-bar  select .this:hover{
+  cursor: pointer;
+} */
+.search-bar button {
+  padding: 10px 18px;
+  border: none;
+  background: #2a63ff;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+/* Header icons container */
+.header-icons {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.header-icons div {
+  text-align: center;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Category bar styles */
+.category-bar {
+  background: white;
+  border-top: 1px solid #eee;
+  border-bottom: 1px solid #eee;
+  padding: 12px 0;
+  margin-top: 5px;
+}
+
+.category-list {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+  font-size: 16px;
+  color: #1C1C1C;
+  font-weight: 500;
+  line-height: 22px;
+
+}
+
+.category-list span:hover {
+  color: #2a63ff;
+  cursor: pointer;
+}
+
+/* Hero section grid */
+.hero-section {
+  display: grid;
+  grid-template-columns: 250px 1fr 250px;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.hero-left {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  height: 370px;
+  width: 1171px;
+}
+
+.hero-left ul li {
+  padding: 10px 0;
+  color: #505050;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.hero-left ul li:hover {
+  color: #2a63ff;
+}
+
+.hero-center {
+  /* background: #c6f2ec; */
+  /* border-radius: 10px; */
+  /* padding: 30px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+
+}
+
+.hero-center img {
+  width: 100%;
+  height: 369px;
+  display: block;
+  /* border-radius: 10px; */
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  /* center vertically */
+  left: 10%;
+  /* move a little from left */
+  transform: translateY(-50%);
+  color: black;
+  /* change based on your banner */
+}
+
+.hero-center h1 {
+  font-size: 32px;
+  width: 60%;
+  margin-bottom: 10px;
+
+}
+
+.hero-center button {
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 130px;
+  margin-top: 15px;
+}
+
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hero-card {
+  background: #d4ebff;
+  /* border-radius: 10px; */
+  padding: 20px;
+  text-align: center;
+
+}
+
+.hero-card button {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #2a63ff;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+}
+
+/* Deals box styles */
+.deals-box {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.deals-grid {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.deals-item {
+  text-align: center;
+}
+
+.deals-item img {
+  width: 155px;
+  height: 151px;
+}
+
+.discount {
+  color: #eb001b;
+  background: #ffe3e3;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin-top: 5px;
+  display: inline-block;
+}
+
+/* Category section styles */
+.category-section {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 30px 0;
+}
+
+.home-and-outdoor {
+  background-image: url("pics/Group\ 969.png");
+  height: 258px;
+  width: 279px;
+}
+
+.home-and-outdoors {
+  background-image: url("pics/Group\ 970.png");
+  height: 258px;
+  width: 279px;
+}
+
+.hard {
+  color: #0c0c0c;
+  font-weight: 600;
+}
+
+.soft {
+  color: #505050;
+  font-weight: 400;
+}
+
+.white {
+  border-color: #ffffff61;
+  padding: 7px;
+  height: 33px;
+  width: 94px;
+  margin-left: 20px;
+  margin-top: 20px;
+  border-radius: 14px;
+}
+
+.category-header {
+  background-color: #fafafa;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.category-header h1 {
+  margin-left: 20px;
+  margin-top: 20px;
+}
+
+.category-products {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+}
+
+.category-products .p-item {
+  text-align: center;
+}
+
+.category-products img {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+}
+
+/* Request block styles */
+.request-block {
+  display: flex;
+  background-image: url("pics/Mask\ group.png");
+  color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 40px 0;
+  height: 420px;
+}
+
+.request-left {
+  flex: 1;
+  padding: 40px;
+}
+
+.request-right {
+  background: white;
+  color: black;
+  padding: 30px;
+  width: 350px;
+  border-radius: 10px;
+  margin: 20px;
+}
+
+.request-right input,
+.request-right textarea,
+.request-right select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.request-right button {
+  width: 100%;
+  padding: 12px;
+  background: #1e7be7;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Recommended section */
+.recommended {
+  margin: 40px 0;
+}
+
+.recommended-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.prod-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+.prod-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+/* Service grid styles */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.service-item {
+  background: white;
+  border-radius: 10px;
+  /* padding: 20px; */
+  text-align: center;
+  padding-bottom: 15px;
+  border-radius: -28px;
+
+}
+
+/* .circlee{
+padding-bottom: 60px;
+background-image: url("pics/Ellipse 12.png");
+width: 24px;
+height: 24px;
+margin-left: 159px;
+margin-bottom: 13px;
+padding-right: 58px;
+} */
+/* .vectorr{
+padding-bottom: 60px;
+background-image: url("pics/search\ glass.png");
+width: 17px;
+height: 18px;
+margin-left: 159px;
+margin-bottom: 13px;
+padding-right: 58px;
+} */
+/* .leftt{
+  text-align: left;
+} */
+.service-item img {
+  width: 246px;
+  height: 143px;
+  object-fit: cover;
+  border-radius: -1px;
+  margin-bottom: 10px;
+  /* filter: brightness(70%);
+  filter: contrast(190%);
+  filter: saturate(90%);
+  filter: drop-shadow(100%);
+  filter:blur(-20%); */
+}
+
+/* Regions grid styles */
+.regions-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.regions-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.region-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  padding: 10px 5px;
+}
+
+.region-box img {
+  width: 35px;
+  height: 25px;
+  object-fit: cover;
+}
+
+.region-box p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.2;
+}
+/* Newsletter styles */
+.newsletter {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.newsletter input {
+  padding: 12px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px;
+}
+
+.newsletter button {
+  padding: 12px 25px;
+  background: #2a63ff;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Footer styles */
+footer {
+  background: white;
+  padding: 50px;
+  margin-top: 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
+  gap: 40px;
+}
+
+.footer-grid h3 {
+  margin-bottom: 10px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 40px;
+  color: #666;
+}

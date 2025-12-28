@@ -1,0 +1,357 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-commerce Homepage</title>
+  <link rel="stylesheet" href="stylepg3.css">
+  <link rel="stylesheet" href="mediascreenpg3.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-flex">
+      <div class="brand"><img src="pics/logo-colored.png" alt="Logo"></div>
+
+      <div class="search-bar">
+        <input type="text" placeholder="Search" />
+        <select>
+          <option>All category</option>
+        </select>
+        <button>Search</button>
+      </div>
+
+      <div class="header-icons">
+        <div><img src="pics/Profile.png" alt="Profile"></div>
+        <div><img src="pics/Message.png" alt="Messages"></div>
+        <div><img src="pics/Orders.png" alt="Orders"></div>
+        <div><img src="pics/Cart.png" alt="Cart"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATEGORY BAR -->
+  <div class="category-bar">
+    <div class="container category-list">
+      <span>All category</span>
+      <span>Hot offers</span>
+      <span>Gift boxes</span>
+      <span>Projects</span>
+      <span>Menu item</span>
+      <span>Help</span>
+      <span>English, USD</span>
+      <span>Ship to <img src="pics/icon.png" alt="Ship icon"></span>
+    </div>
+  </div>
+
+  <!-- PAGE LAYOUT -->
+  <section class="page-layout">
+
+    <!-- FILTER SIDEBAR -->
+    <aside class="filter-sidebar">
+      <h3>Category</h3>
+      <ul>
+        <li><a href="#">Mobile accessory</a></li>
+        <li><a href="#">Electronics</a></li>
+        <li><a href="#">Smartphones</a></li>
+        <li><a href="#">Modern tech</a></li>
+        <li><a href="#" class="blue">See all</a></li>
+      </ul>
+
+      <h3>Brands</h3>
+      <label><input type="checkbox"> Samsung</label>
+      <label><input type="checkbox"> Apple</label>
+      <label><input type="checkbox"> Huawei</label>
+      <label><input type="checkbox"> Poco</label>
+      <label><input type="checkbox"> Lenovo</label>
+      <a href="#" class="blue">See all</a>
+
+      <h3>Features</h3>
+      <label><input type="checkbox"> Metallic</label>
+      <label><input type="checkbox"> Plastic cover</label>
+      <label><input type="checkbox"> 8GB Ram</label>
+      <label><input type="checkbox"> Super power</label>
+      <label><input type="checkbox"> Large Memory</label>
+      <a href="#" class="blue">See all</a>
+
+      <h3>Condition</h3>
+      <label><input type="radio" name="condition" checked> Any</label>
+      <label><input type="radio" name="condition"> Refurbished</label>
+      <label><input type="radio" name="condition"> Brand new</label>
+      <label><input type="radio" name="condition"> Old items</label>
+
+      <h3>Price range</h3>
+      <input type="range" min="0" max="10000" style="width:100%;">
+
+      <div style="display:flex;gap:10px;margin-top:10px;">
+        <input type="number" placeholder="Min" style="padding:8px;border:1px solid #ccc;border-radius:5px;width:70px;">
+        <input type="number" placeholder="Max" style="padding:8px;border:1px solid #ccc;border-radius:5px;width:70px;">
+        <button
+          style="padding:8px 15px;background:#2a63ff;border:none;color:#fff;border-radius:5px;cursor:pointer;">Apply</button>
+      </div>
+
+      <h3>Ratings</h3>
+      <label><input type="checkbox"> ⭐⭐⭐⭐⭐</label>
+      <label><input type="checkbox"> ⭐⭐⭐⭐</label>
+      <label><input type="checkbox"> ⭐⭐⭐</label>
+      <label><input type="checkbox"> ⭐⭐</label>
+      <label><input type="checkbox"> ⭐</label>
+    </aside>
+
+    <!-- PRODUCT LIST COLUMN -->
+    <div>
+
+      <!-- TOP RESULT BAR -->
+      <div class="results-header"
+        style="display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;">
+        <p><strong>12,911 items</strong> in Mobile accessory</p>
+
+        <div style="display:flex;align-items:center;gap:15px;">
+          <label style="display:flex;align-items:center;gap:6px;font-size:14px;color:#505050;">
+            <input type="checkbox" checked>
+            Verified only
+          </label>
+
+          <select style="padding:8px 10px;border:1px solid #dee2e7;border-radius:6px;font-size:14px;">
+            <option>Featured</option>
+            <option>Newest</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+
+          <div style="display:flex;gap:8px;">
+            <button
+              style="border:1px solid #dee2e7;padding:6px 10px;border-radius:6px;background:#fff;cursor:pointer;">≡</button>
+            <button
+              style="border:1px solid #dee2e7;padding:6px 10px;border-radius:6px;background:#fff;cursor:pointer;">▦</button>
+          </div>
+        </div>
+      </div>
+<!-- PRODUCT GRID -->
+<div class="product-grid">
+
+  <div class="product-card">
+    <img src="pics/gf.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/image 22.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/cc.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/fyjr.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/6.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/image 22.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/image 3400.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/image 35.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <img src="pics/gf.png" alt="Product">
+    <div class="product-info">
+      <h4>Xiaomi Redmi Note 11</h4>
+      <p class="hard">$99.50 <span class="soft">$1128.00</span></p>
+      <p class="rating">⭐⭐⭐⭐⭐</p>
+      <p class="soft">GoPro HERO6 4K Action Camera - Black</p>
+      <a href="#" class="details-link">View details</a>
+      <button class="wishlist-btn">♡</button>
+    </div>
+  </div>
+
+
+
+</div>
+     
+      <!-- PAGINATION -->
+      <div class="pagination">
+        <div class="show-count">
+          Show:
+          <select>
+            <option>10</option>
+            <option>20</option>
+            <option>30</option>
+            <option>50</option>
+          </select>
+        </div>
+
+        <ul class="page-numbers">
+          <li class="active"><a href="#">1</a></li>
+          <li><a href="#">2</a></li>
+          <li><a href="#">3</a></li>
+          <li><a href="#">Next ›</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <div class="newsletter container">
+    <h2 class="hard">Subscribe on our newsletter</h2>
+    <p class="soft">Get daily news on upcoming offers from many suppliers all over the world</p>
+    <input type="text" placeholder="Email">
+    <button>Subscribe</button>
+  </div>
+
+  <footer>
+  <div class="container footer-grid">
+    
+    <!-- FIRST COLUMN WITH LOGO + TEXT + SOCIAL ICONS -->
+    <div>
+      <img src="pics/logo-colored.png" alt="Logo">
+      <p class="soft">Best information about the company...</p>
+
+      <!-- SOCIAL ICONS -->
+      <div class="social-icons" style="display:flex; gap:10px; margin-top:10px;">
+        <a href="#" target="_blank">
+          <img src="pics/Fill 183.png" alt="Facebook" style="width:30px; height:30px;">
+        </a>
+        <a href="#" target="_blank">
+          <img src="pics/Fill 209.png" alt="LinkedIn" style="width:30px; height:30px;">
+        </a>
+        <a href="#" target="_blank">
+          <img src="pics/Combined Shape.png" alt="Instagram" style="width:30px; height:30px;">
+        <a href="#" target="_blank">
+          <img src="pics/dhr.png" alt="twitter" style="width:30px; height:30px;">
+        </a>
+        <a href="#" target="_blank">
+          <img src="pics/drhd.png" alt="youtube" style="width:30px; height:30px;">
+        </a>
+      </div>
+    </div>
+
+    <div>
+      <p class="hard">About</p>
+      <p class="soft">
+        <a href="about.html">About us</a><br>
+        <a href="store.html">Find store</a><br>
+        <a href="categories.html">Categories</a><br>
+        <a href="blogs.html">Blogs</a>
+      </p>
+    </div>
+
+    <div>
+      <p class="hard">Partnership</p>
+      <p class="soft">
+        <a href="about.html">About us</a><br>
+        <a href="store.html">Find store</a><br>
+        <a href="categories.html">Categories</a><br>
+        <a href="blogs.html">Blogs</a>
+      </p>
+    </div>
+
+    <div>
+      <p class="hard">Information</p>
+      <p class="soft">
+        <a href="help.html">Help center</a><br>
+        <a href="refund.html">Money refund</a><br>
+        <a href="shipping.html">Shipping</a><br>
+        <a href="contact.html">Contact Us</a>
+      </p>
+    </div>
+
+    <div>
+      <p class="hard">For users</p>
+      <p class="soft">
+        <a href="login.html">Login</a><br>
+        <a href="register.html">Register</a><br>
+        <a href="settings.html">Settings</a><br>
+        <a href="orders.html">My Orders</a>
+      </p>
+    </div>
+
+    <div>
+      <p class="hard">Get app</p>
+      <a href="#"><img src="pics/market-button.png" alt="Google Play"></a>
+      <a href="#"><img src="pics/Group.png" alt="App Store"></a>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">© 2023 Ecommerce</p>
+</footer>
+</body>
+</html>

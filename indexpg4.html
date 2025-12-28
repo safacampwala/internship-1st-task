@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Detail</title>
+  <link rel="stylesheet" href="stylepg4.css" />
+</head>
+
+<body>
+
+<script>
+function changeImage(smallImg) {
+  document.getElementById("mainProductImg").src = smallImg.src;
+}
+</script>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <img src="logo.png" alt="Brand logo" />
+      <div>
+        <h2 class="hard">Brand</h2>
+        <p class="soft">Best shop online</p>
+      </div>
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="Search" />
+      <select><option>All category</option></select>
+      <button>Search</button>
+    </div>
+
+    <div class="icons">
+      <div><span>👤</span><p class="soft">Profile</p></div>
+      <div><span>💬</span><p class="soft">Message</p></div>
+      <div><span>🛒</span><p class="soft">Cart</p></div>
+    </div>
+  </div>
+
+  <nav class="categories container">
+    <a>All category</a>
+    <a>Hot offers</a>
+    <a>Gift boxes</a>
+    <a>Projects</a>
+    <a>Menu item</a>
+    <a>Help</a>
+  </nav>
+</header>
+
+<!-- MAIN GRID -->
+<main class="container product-layout">
+
+  <!-- LEFT PRODUCT IMAGES -->
+  <section class="product-left">
+    <div class="img-wrapper">
+      <img id="mainProductImg" src="product1.jpg" class="main-img" />
+    </div>
+
+    <div class="thumbs">
+      <img src="product1.jpg" onclick="changeImage(this)">
+      <img src="product2.jpg" onclick="changeImage(this)">
+      <img src="product3.jpg" onclick="changeImage(this)">
+      <img src="product4.jpg" onclick="changeImage(this)">
+    </div>
+  </section>
+
+  <!-- CENTER PRODUCT INFO -->
+  <section class="product-info">
+    <button class="wishlist">♡ Save for later</button>
+
+    <h2 class="hard">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle</h2>
+    <p class="rating">⭐ 4.8 · 32 reviews · 154 sold</p>
+
+    <div class="price-box">
+      <div><h3 class="price">$98.00</h3><p class="soft">50-100 pcs</p></div>
+      <div><h3 class="price">$90.00</h3><p class="soft">100-700 pcs</p></div>
+      <div><h3 class="price">$78.00</h3><p class="soft">700+ pcs</p></div>
+    </div>
+
+    <ul class="meta">
+      <li><span>Price:</span> Negotiable</li>
+      <li><span>Type:</span> Classic shoes</li>
+      <li><span>Material:</span> Plastic material</li>
+      <li><span>Design:</span> Modern nice</li>
+      <li><span>Customization:</span> Logo & packaging available</li>
+      <li><span>Warranty:</span> 2 years</li>
+    </ul>
+
+    <button class="add-btn">Add to cart</button>
+  </section>
+
+  <!-- RIGHT COLUMN (Seller + You may like) -->
+  <aside class="right-side">
+
+    <!-- SELLER CARD -->
+    <div class="seller-card">
+      <div class="seller-head">
+        <div class="seller-icon">R</div>
+        <div>
+          <h4 class="hard">Supplier</h4>
+          <p class="soft">Guanjoi Trading LLC</p>
+        </div>
+      </div>
+
+      <ul class="soft seller-info">
+        <li>Germany, Berlin</li>
+        <li>Verified Seller</li>
+        <li>Worldwide shipping</li>
+      </ul>
+
+      <button class="cta">Send inquiry</button>
+      <a class="profile-link" href="#">Seller's profile</a>
+    </div>
+
+    <!-- YOU MAY LIKE -->
+    <div class="may-like-box">
+      <h3 class="hard">You may like</h3>
+
+      <div class="may-like-side">
+        <div class="side-card">
+          <img src="like1.jpg">
+          <div>
+            <p class="soft">Men Blazers Sets</p>
+            <p class="price-range">$7.00–$99.50</p>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <img src="like2.jpg">
+          <div>
+            <p class="soft">Men Shirt Sleeve Polo</p>
+            <p class="price-range">$7.00–$99.50</p>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <img src="like3.jpg">
+          <div>
+            <p class="soft">Basketball Crew Socks</p>
+            <p class="price-range">$7.00–$99.50</p>
+          </div>
+        </div>
+
+        <div class="side-card">
+          <img src="like4.jpg">
+          <div>
+            <p class="soft">New Summer T-Shirts</p>
+            <p class="price-range">$7.00–$99.50</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+</main>
+
+<!-- DESCRIPTION TABS -->
+<section class="container tabs">
+  <nav class="tab-links">
+    <a class="active">Description</a>
+    <a>Reviews</a>
+    <a>Shipping</a>
+    <a>About seller</a>
+  </nav>
+
+  <div class="tab-content">
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod.</p>
+
+    <table>
+      <tr><td>Model</td><td>#8786867</td></tr>
+      <tr><td>Style</td><td>Classic style</td></tr>
+      <tr><td>Certificate</td><td>ISO-898921212</td></tr>
+      <tr><td>Size</td><td>34mm x 450mm x 19mm</td></tr>
+      <tr><td>Memory</td><td>36GB RAM</td></tr>
+    </table>
+
+    <ul class="checks">
+      <li>✔ Some great feature name here</li>
+      <li>✔ Lorem ipsum dolor sit amet</li>
+      <li>✔ Duis aute irure dolor in reprehenderit</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="container related">
+  <h3 class="hard">Related products</h3>
+
+  <div class="related-grid">
+    <div class="card">
+      <img src="rel1.jpg" />
+      <p class="soft">Xiaomi Redmi 8</p>
+      <p class="price-range">$32.00 - $40.00</p>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="container newsletter">
+  <h2 class="hard">Super discount on more than 100 USD</h2>
+  <p class="soft">Have you ever finally just write dummy info</p>
+
+  <div class="input-wrap">
+    <input type="email" placeholder="Your email" />
+    <button>Shop now</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <img src="logo.png" width="50" />
+      <p class="soft">Best information about the company goes here.</p>
+    </div>
+
+    <div>
+      <h4>About</h4>
+      <a>About Us</a>
+      <a>Find store</a>
+      <a>Categories</a>
+    </div>
+
+    <div>
+      <h4>Partnership</h4>
+      <a>About Us</a>
+      <a>Find store</a>
+    </div>
+
+    <div>
+      <h4>Information</h4>
+      <a>Help Center</a>
+      <a>Money Refund</a>
+    </div>
+
+    <div>
+      <h4>For users</h4>
+      <a>Login</a>
+      <a>Register</a>
+      <a>My Orders</a>
+    </div>
+  </div>
+
+  <p class="copyright">© 2023 Ecommerce.</p>
+</footer>
+
+</body>
+</html>
